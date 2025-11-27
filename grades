@@ -1,0 +1,44 @@
+import sys
+
+# Check if 5 subject marks are provided
+if len(sys.argv) == 6:
+    script_name = sys.argv[0]
+    m1 = float(sys.argv[1])
+    m2 = float(sys.argv[2])
+    m3 = float(sys.argv[3])
+    m4 = float(sys.argv[4])
+    m5 = float(sys.argv[5])
+
+    print("User provided input values:")
+else:
+    script_name = sys.argv[0]
+    # Default marks
+    m1 = 75
+    m2 = 80
+    m3 = 70
+    m4 = 85
+    m5 = 90
+
+    print("No input given - using default values:")
+
+# Calculate average
+average = (m1 + m2 + m3 + m4 + m5) / 5
+
+# Grade calculation
+if average >= 90:
+    grade = "A"
+elif average >= 75:
+    grade = "B"
+elif average >= 60:
+    grade = "C"
+elif average >= 50:
+    grade = "D"
+else:
+    grade = "Fail"
+
+# Display results
+print("Script Name:", script_name)
+print("Marks:", m1, m2, m3, m4, m5)
+print("Average Marks:", round(average, 2))
+print("Grade:", grade)
+ 
